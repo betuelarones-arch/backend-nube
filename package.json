@@ -1,0 +1,15 @@
+{
+  "name": "registro-cloud-backend",
+  "version": "1.0.0",
+  "description": "API REST serverless para gestión de estudiantes - Registro Cloud Innovation Day",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": ["aws", "lambda", "serverless", "dynamodb", "api-gateway"],
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/lib-dynamodb": "^3.600.0",
+    "@aws-sdk/client-dynamodb": "^3.600.0"
+  }
+}
